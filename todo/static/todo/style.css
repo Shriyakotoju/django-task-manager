@@ -1,0 +1,108 @@
+/* Body and container */
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 500px;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Form */
+.task-form {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.task-form input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px 0 0 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.task-form button {
+    padding: 10px 20px;
+    border: none;
+    background: #28a745;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 6px 6px 0;
+    transition: all 0.3s ease;
+}
+
+.task-form button:hover {
+    background: #218838;
+}
+
+/* Task list */
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    background: #fff;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.5s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.task-item.completed .task-link{
+    text-decoration: line-through; /* strikethrough the text */
+    color: #6c757d; /* gray color for completed */
+    font-weight: normal; 
+    opacity: 0.8;
+}
+
+.task-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.task-item.completed .task-link {
+    color: #155724;
+    font-weight: bold;
+}
+
+/* Task actions */
+.task-actions a {
+    margin-left: 10px;
+    color: #dc3545;
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+
+.task-actions a:hover {
+    transform: scale(1.2);
+}
+
+/* Hover effect on task */
+.task-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
